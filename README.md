@@ -22,13 +22,19 @@ Computer Engineering at Universitas Syiah Kuala
 
 **[Portfolio](https://www.alpaca.web.id/)** &emsp; [LinkedIn](https://www.linkedin.com/in/nabil-muhammad-tsadzali-a49a6135a) &emsp; [Instagram](https://instagram.com/nbl_avocado31)
 
-**[ElderSafe](https://github.com/SweetAlpac4/eldersafe)** &nbsp; Fall alerts<br>
-**[VORA](https://github.com/0xda3m0ns/VORA)** &nbsp; PLC recovery tests<br>
-**[ScanGuard](https://github.com/maksalarina12/ScanGuard-System)** &nbsp; QRIS verification
+### Pinned projects
+
+- **[SweetAlpac4](https://github.com/SweetAlpac4/SweetAlpac4)** · My GitHub profile and project index.
+- **[Alpaca Ecosystem Backup](https://github.com/SweetAlpac4/alpaca-ecosystem-backup)** · Restore my Linux setup one module at a time, from Ghostty to Sonora.
+- **[Alpaca Git](https://github.com/SweetAlpac4/alpaca-git)** · Work with local Git repos, browse GitHub, and read RSS in the terminal.
+- **[Alpaca Portfolio](https://github.com/SweetAlpac4/alpaca-portfolio)** · A voxel portfolio with a 3D room, a jukebox, and six playable minigames.
 
 <details>
 <summary>More projects and highlights</summary>
 
+- **[ElderSafe](https://github.com/SweetAlpac4/eldersafe)** · Fall alerts
+- **[VORA](https://github.com/0xda3m0ns/VORA)** · PLC recovery tests
+- **[ScanGuard](https://github.com/maksalarina12/ScanGuard-System)** · QRIS verification
 - **Video routing** · Q-learning in Mininet and [network path classification](https://github.com/SweetAlpac4/ta-sdn-ml)
 - **SIFULIN** · Mapping informal businesses during my internship at BPS Langsa
 - **Ref Manager** · Offline reference library and citation generator
